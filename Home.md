@@ -1,3 +1,3 @@
 # QA Key Players
 
-Martin Fowler
+[Martin Fowler](http://en.wikipedia.org/wiki/Martin_Fowler)
